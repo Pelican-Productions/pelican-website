@@ -19,9 +19,9 @@
       - 'home'
   order: 4
 - id: 'course-submissions-close'
-  when: '6 Dec'
-  sub: '2026'
-  title: 'Cert IV & Diploma audition submissions close'
+  when: 'Now'
+  sub: 'Open'
+  title: 'Cert IV & Diploma still accepting auditions'
   text: 'Video auditions for the 2027 Certificate IV and Diploma of Musical Theatre.'
   href: '/courses/'
   lists:
@@ -71,9 +71,9 @@
       - 'cert-iv-auditions'
   order: 10
 - id: 'cert-iv-final-submissions'
-  when: '6 Dec'
-  sub: '2026'
-  title: 'Final submissions (closing date)'
+  when: 'Now'
+  sub: 'Open'
+  title: 'Still accepting auditions'
   lists:
       - 'cert-iv-auditions'
   order: 11
@@ -85,9 +85,9 @@
       - 'diploma-auditions'
   order: 12
 - id: 'diploma-final-submissions'
-  when: '6 Dec'
-  sub: '2026'
-  title: 'Final submissions close'
+  when: 'Now'
+  sub: 'Open'
+  title: 'Still accepting auditions'
   lists:
       - 'diploma-auditions'
   order: 13
