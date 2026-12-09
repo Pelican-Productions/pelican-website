@@ -92,15 +92,15 @@
       - 'diploma-auditions'
   order: 13
 - id: 'diploma-callbacks'
-  when: '7 Dec'
-  sub: '2026'
+  when: 'Now'
+  sub: 'Open'
   title: 'Callback auditions'
   lists:
       - 'diploma-auditions'
   order: 14
 - id: 'diploma-notified'
-  when: '8 Dec'
-  sub: '2026'
+  when: 'Now'
+  sub: 'Open'
   title: 'Successful applicants notified'
   lists:
       - 'diploma-auditions'
