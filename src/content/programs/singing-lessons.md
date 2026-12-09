@@ -21,7 +21,6 @@ offerings:
 teachers:
     - 'kylie-green'
     - 'maisie-aitken'
-    - 'jemma-allen'
     - 'michael-griffiths'
     - 'reo-gerhardy'
 sections:
