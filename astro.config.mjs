@@ -128,6 +128,7 @@ export default defineConfig({
         '/blog': '/about/',
         '/trips/europe-2028': '/trips/',
         '/testimonials': '/',
+        '/programs/singing-lessons/jemma-allen': '/programs/singing-lessons/',
         '/whats-on': '/',
         '/faq': '/',
         '/pelican-productions-privacy-policy': '/',
